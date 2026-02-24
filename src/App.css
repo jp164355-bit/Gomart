@@ -1,0 +1,258 @@
+/* ================= RESET ================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================= FULL HEIGHT FIX ================= */
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+/* ================= BODY ================= */
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #eef2f7, #f9fafb);
+  display: flex;
+  justify-content: center;   /* MAIN CENTER */
+  align-items: center;       /* MAIN CENTER */
+}
+
+/* ================= ROOT WRAPPER ================= */
+
+#root {
+  width: 100%;
+  max-width: 1400px;   /* CENTER LIMIT */
+  min-height: 100%;
+  background: transparent;
+}
+
+/* ================= APP ================= */
+
+.app {
+  width: 100%;
+  min-height: 100%;
+}
+
+/* ================= CENTER PAGES ================= */
+
+.page-center {
+  width: 100%;
+  min-height: calc(100vh - 20px);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+}
+
+/* ================= CARD ================= */
+
+.card-box {
+  background: white;
+  width: 100%;
+  max-width: 400px;
+
+  padding: 45px 35px;
+  border-radius: 18px;
+
+  text-align: center;
+
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+/* ================= CONTAINER (SHOP / CART / ORDERS) ================= */
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+
+  margin: 0 auto;      /* HORIZONTAL CENTER */
+  padding: 25px;
+}
+
+/* ================= HEADER ================= */
+
+.main-header,
+header {
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+/* ================= SEARCH ================= */
+
+.search {
+  flex: 1;
+  max-width: 420px;
+
+  padding: 10px 12px;
+
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* ================= FILTER ================= */
+
+.filter {
+  width: 100%;
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* CENTER FILTER */
+
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.filter-btn {
+  background: #e5e7eb;
+  color: #111;
+
+  border: none;
+  padding: 7px 15px;
+
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: #ff7a00;
+  color: white;
+}
+
+/* ================= PRODUCTS GRID ================= */
+
+.products {
+  width: 100%;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+
+  gap: 20px;
+
+  justify-content: center;
+}
+
+/* ================= PRODUCT CARD ================= */
+
+.product-card {
+  background: white;
+
+  padding: 18px;
+
+  border-radius: 14px;
+
+  text-align: center;
+
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+}
+
+/* ================= BUTTON ================= */
+
+button {
+  background: linear-gradient(135deg, #ff9800, #ff6b00);
+
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+
+  padding: 8px 16px;
+
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.secondary {
+  background: gray;
+}
+
+/* ================= INPUT ================= */
+
+input {
+  width: 100%;
+
+  padding: 11px;
+
+  margin: 15px 0;
+
+  border-radius: 7px;
+  border: 1px solid #ccc;
+}
+
+/* ================= CART ================= */
+
+.cart-item {
+  background: white;
+
+  padding: 12px;
+
+  margin-bottom: 10px;
+
+  border-radius: 10px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ================= ORDERS ================= */
+
+.order-card {
+  background: white;
+
+  padding: 15px;
+
+  margin-bottom: 12px;
+
+  border-radius: 10px;
+}
+
+/* ================= DARK MODE ================= */
+
+.dark {
+  background: #0f172a;
+  color: white;
+}
+
+.dark .card-box,
+.dark .product-card,
+.dark .cart-item,
+.dark .order-card {
+  background: #1e293b;
+}
+
+.dark input,
+.dark .search {
+  background: #334155;
+  color: white;
+  border: none;
+}
+
+.dark .filter-btn {
+  background: #334155;
+  color: white;
+}
